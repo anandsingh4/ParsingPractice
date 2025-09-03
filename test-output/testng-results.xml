@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-02T23:31:01 IST" name="Suite" finished-at="2025-09-02T23:31:03 IST" duration-ms="2428">
+    <groups>
+    </groups>
+    <test started-at="2025-09-02T23:31:01 IST" name="Test" finished-at="2025-09-02T23:31:03 IST" duration-ms="2428">
+      <class name="Parsing.ParsingPractice">
+        <test-method signature="DataAPI()[pri:1, instance:Parsing.ParsingPractice@7d20d0b]" started-at="2025-09-02T23:31:01 IST" name="DataAPI" finished-at="2025-09-02T23:31:03 IST" duration-ms="2353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DataAPI -->
+        <test-method signature="MetaDataParsing()[pri:2, instance:Parsing.ParsingPractice@7d20d0b]" started-at="2025-09-02T23:31:03 IST" name="MetaDataParsing" finished-at="2025-09-02T23:31:03 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MetaDataParsing -->
+      </class> <!-- Parsing.ParsingPractice -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

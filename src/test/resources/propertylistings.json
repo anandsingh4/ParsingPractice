@@ -1,0 +1,124 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "type": "array",
+    "items": {
+        "$ref": "#/definitions/Welcome4Element"
+    },
+    "definitions": {
+        "Welcome4Element": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "propertyId": {
+                    "type": "integer"
+                },
+                "title": {
+                    "type": "string"
+                },
+                "location": {
+                    "$ref": "#/definitions/Location"
+                },
+                "details": {
+                    "$ref": "#/definitions/Details"
+                },
+                "owners": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/Owner"
+                    }
+                },
+                "id": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "details",
+                "id",
+                "location",
+                "owners",
+                "propertyId",
+                "title"
+            ],
+            "title": "Welcome4Element"
+        },
+        "Details": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "configuration": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "areaSqft": {
+                    "type": "integer"
+                },
+                "possessionStatus": {
+                    "type": "string"
+                },
+                "furnishingStatus": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "areaSqft",
+                "configuration",
+                "furnishingStatus",
+                "possessionStatus"
+            ],
+            "title": "Details"
+        },
+        "Location": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "city": {
+                    "type": "string"
+                },
+                "locality": {
+                    "$ref": "#/definitions/Locality"
+                }
+            },
+            "required": [
+                "city",
+                "locality"
+            ],
+            "title": "Location"
+        },
+        "Locality": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "id": {
+                    "type": "integer"
+                },
+                "name": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "id",
+                "name"
+            ],
+            "title": "Locality"
+        },
+        "Owner": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "ownerId": {
+                    "type": "string"
+                },
+                "ownerType": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "ownerId",
+                "ownerType"
+            ],
+            "title": "Owner"
+        }
+    }
+}
